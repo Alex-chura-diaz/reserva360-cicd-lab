@@ -1,0 +1,13 @@
+
+:root{font-family:Inter,system-ui,sans-serif;color:#172b3a;background:#f3f7fa}
+*{box-sizing:border-box}body{margin:0}.container{max-width:900px;margin:40px auto;padding:24px}
+header{background:#163b56;color:white;padding:32px;border-radius:18px;margin-bottom:28px}
+h1{font-size:2.2rem;margin:8px 0}.eyebrow{color:#62d6c8;font-weight:700;letter-spacing:.12em;font-size:.75rem}
+.rooms{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px}
+.room,.panel{background:white;border:1px solid #dbe5eb;border-radius:14px;padding:18px}
+.room h3{margin:0 0 8px}.price{font-size:1.35rem;font-weight:700;color:#087e78}
+.panel{margin-top:22px}form{display:grid;gap:9px;max-width:440px}
+input,select{padding:11px;border:1px solid #b8c9d3;border-radius:8px;font:inherit}
+button{margin-top:10px;background:#087e78;color:white;border:0;border-radius:8px;padding:13px;font-weight:700;cursor:pointer}
+button:hover{background:#06635f}button:disabled{opacity:.5;cursor:not-allowed}
+#message{font-weight:600;min-height:24px}.error{color:#b42318}.success{color:#087e45}

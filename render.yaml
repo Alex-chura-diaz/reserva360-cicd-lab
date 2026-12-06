@@ -1,0 +1,10 @@
+
+services:
+  - type: web
+    name: reserva360-mini
+    runtime: node
+    plan: free
+    buildCommand: npm ci && npm run build
+    startCommand: npm start
+    healthCheckPath: /api/health
+    autoDeploy: false

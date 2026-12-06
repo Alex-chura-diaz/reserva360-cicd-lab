@@ -1,0 +1,34 @@
+
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Reserva360 Mini</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <main class="container">
+    <header><span class="eyebrow">RESERVA360 · DEMO</span><h1>Encuentra tu próxima estancia</h1>
+      <p>Selecciona una habitación y confirma tu reserva.</p></header>
+    <section aria-labelledby="rooms-title">
+      <h2 id="rooms-title">Habitaciones disponibles</h2>
+      <div id="rooms" class="rooms" aria-live="polite"></div>
+    </section>
+    <section class="panel">
+      <h2>Completar reserva</h2>
+      <form id="booking-form">
+        <label for="guestName">Nombre del huésped</label>
+        <input id="guestName" name="guestName" placeholder="Ej. Ana Pérez" required>
+        <label for="roomId">Habitación</label>
+        <select id="roomId" name="roomId" required><option value="">Selecciona una habitación</option></select>
+        <label for="nights">Noches</label>
+        <input id="nights" name="nights" type="number" min="1" max="30" value="1" required>
+        <button type="submit">Confirmar reserva</button>
+      </form>
+      <p id="message" role="status" aria-live="polite"></p>
+    </section>
+  </main>
+  <script src="/app.js"></script>
+</body>
+</html>

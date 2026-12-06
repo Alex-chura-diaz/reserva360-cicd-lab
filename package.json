@@ -1,0 +1,22 @@
+{
+  "name": "reserva360-cicd-lab",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node --watch src/server.js",
+    "start": "node src/server.js",
+    "build": "node scripts/build.js",
+    "test:unit": "node --test tests/unit/*.test.js",
+    "test:api": "node --test tests/api/*.test.js",
+    "test:ui": "playwright test",
+    "test": "npm run test:unit && npm run test:api && npm run test:ui"
+  },
+  "dependencies": {
+    "express": "^5.1.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.56.0",
+    "supertest": "^7.1.4"
+  }
+}
