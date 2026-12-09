@@ -12,7 +12,7 @@ export function calculateTotal(pricePerNight, nights) {
   if (!Number.isInteger(nights) || nights < 1 || nights > 30) {
     throw new Error("La cantidad de noches debe estar entre 1 y 30");
   }
-  return Number((pricePerNight * nights).toFixed(2));
+  return Number((pricePerNight * nights + 10).toFixed(2));
 }
 
 export function createReservation({ roomId, guestName, nights }, inventory = rooms) {
