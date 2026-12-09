@@ -69,6 +69,11 @@ jobs:
         with:
           node-version: 22
       - run: npm ci
+      - name: Descargar artefacto de build
+        uses: actions/download-artifact@v4
+        with:
+          name: reserva360-build
+          path: dist/
       - name: Instalar Chromium
         run: npx playwright install --with-deps chromium
       - name: Ejecutar UI tests
